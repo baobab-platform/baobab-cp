@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   foundation:
-    uses: baobab-platform/shared/.github/workflows/foundation-repository-gates.yml@75b1fa96462f5e5148f842c47ace805ec8e679b5
+    uses: baobab-platform/shared/.github/workflows/foundation-repository-gates.yml@21bb6787b4f01e2553cda7d0c2ec49a7848dff15
     secrets:
       SHARED_READ_TOKEN: ${{ secrets.SHARED_READ_TOKEN }}
     with:
