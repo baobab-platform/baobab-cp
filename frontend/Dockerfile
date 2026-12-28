@@ -1,7 +1,7 @@
 # CP Console image (ADR-BCP-019 sections 89-90). Build from the repository
 # root, which holds the pnpm workspace and its lockfile:
 #   docker build --file frontend/Dockerfile .
-FROM node:26.13.0-trixie-slim@sha256:e4db4c914bf8ad241bd24804fc25d272d89bad97e68cdc8a1414862790a02c39 AS build
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS build
 WORKDIR /workspace
 ENV NEXT_TELEMETRY_DISABLED=1
 # Node 26 no longer bundles Corepack: install the reviewed exact version.
